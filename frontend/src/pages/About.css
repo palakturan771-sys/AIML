@@ -1,0 +1,490 @@
+
+/* Main Page */
+.about-page {
+  background: #f8fafc;
+  color: #102a43;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.about-page section {
+  box-sizing: border-box;
+}
+
+/* Hero */
+.about-hero {
+  min-height: 390px;
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: linear-gradient(120deg, #0d7c85, #102a43);
+  color: white;
+}
+
+.about-hero-content {
+  max-width: 650px;
+}
+
+.about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #bae6fd;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.about-hero h1 {
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.about-hero h1 span {
+  display: block;
+  color: #7dd3fc;
+}
+
+.about-hero-content > p {
+  color: #e0f2fe;
+  line-height: 1.8;
+  max-width: 570px;
+}
+
+.about-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 27px;
+  padding: 14px 22px;
+  border-radius: 9px;
+  background: white;
+  color: #0d7c85;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.about-hero-btn:hover {
+  transform: translateY(-3px);
+  background: #e0f2fe;
+}
+
+/* Hero Visual */
+.about-hero-visual {
+  position: relative;
+  width: 260px;
+  height: 250px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.about-visual-circle {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #7dd3fc;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  animation: aboutFloat 4s ease-in-out infinite;
+}
+
+.about-floating-card {
+  position: absolute;
+  right: -15px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 12px;
+  background: white;
+  color: #102a43;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-floating-card svg {
+  color: #0d7c85;
+}
+
+.about-floating-card strong,
+.about-floating-card span {
+  display: block;
+}
+
+.about-floating-card strong {
+  font-size: 12px;
+}
+
+.about-floating-card span {
+  color: #64748b;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+/* Introduction */
+.about-introduction {
+  padding: 75px 8%;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-section-label {
+  color: #0d7c85;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.about-intro-text h2,
+.about-dataset-heading h2,
+.about-mission-heading h2,
+.about-tech-heading h2 {
+  font-size: 32px;
+  margin: 13px 0 20px;
+}
+
+.about-intro-text p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.about-intro-visual {
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e5edf2;
+  box-shadow: 0 12px 35px rgba(16, 42, 67, 0.06);
+}
+
+.about-intro-icon {
+  width: 110px;
+  height: 110px;
+  margin: auto auto 22px;
+  border-radius: 30px;
+  display: grid;
+  place-items: center;
+  background: #e0f2fe;
+  color: #0d7c85;
+}
+
+.about-intro-visual h3 {
+  font-size: 22px;
+}
+
+.about-intro-visual > p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+
+.about-visual-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.about-visual-tags span {
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #f0fdfa;
+  color: #0d7c85;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Dataset */
+.about-dataset {
+  padding: 65px 8%;
+  background: #e0f2fe;
+}
+
+.about-dataset-heading {
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+.about-dataset-heading > p,
+.about-mission-heading > p,
+.about-tech-heading > p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.about-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.about-stat-card {
+  padding: 25px 15px;
+  border-radius: 15px;
+  background: white;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.about-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(16, 42, 67, 0.08);
+}
+
+.about-stat-card svg {
+  color: #0d7c85;
+}
+
+.about-stat-card h3 {
+  font-size: 30px;
+  margin: 13px 0 7px;
+}
+
+.about-stat-card p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.about-dataset-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 17px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.about-dataset-note svg {
+  color: #0d7c85;
+  flex-shrink: 0;
+}
+
+.about-dataset-note p {
+  color: #334e68;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Mission */
+.about-mission-section {
+  padding: 75px 8%;
+}
+
+.about-mission-heading,
+.about-tech-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.about-mission-card {
+  padding: 25px 20px;
+  border: 1px solid #e5edf2;
+  border-radius: 15px;
+  background: white;
+  transition: 0.3s;
+}
+
+.about-mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(16, 42, 67, 0.07);
+}
+
+.about-mission-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e0f2fe;
+  color: #0d7c85;
+  margin-bottom: 20px;
+}
+
+.about-mission-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.about-mission-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Technologies */
+.about-tech-section {
+  padding: 60px 8%;
+  background: white;
+}
+
+.about-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.about-tech-list span {
+  padding: 13px 22px;
+  border: 1px solid #bae6fd;
+  border-radius: 30px;
+  background: #f0f9ff;
+  color: #0d7c85;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Call to Action */
+.about-cta {
+  margin: 65px 8%;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #102a43, #0d7c85);
+  color: white;
+}
+
+.about-cta h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.about-cta p {
+  color: #dbeafe;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.about-cta a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 20px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: white;
+  color: #0d7c85;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.about-cta a:hover {
+  transform: translateY(-3px);
+  background: #e0f2fe;
+}
+
+/* Disclaimer */
+.about-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 8% 40px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.about-disclaimer svg {
+  color: #0d7c85;
+  flex-shrink: 0;
+}
+
+/* Animation */
+@keyframes aboutFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .about-stat-grid,
+  .about-mission-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-introduction {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 700px) {
+  .about-hero {
+    padding: 50px 6%;
+  }
+
+  .about-hero-visual {
+    display: none;
+  }
+
+  .about-introduction {
+    grid-template-columns: 1fr;
+    padding: 50px 6%;
+  }
+
+  .about-dataset,
+  .about-mission-section,
+  .about-tech-section {
+    padding: 50px 6%;
+  }
+
+  .about-cta {
+    margin: 40px 6%;
+    padding: 28px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-stat-grid,
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-intro-text h2,
+  .about-dataset-heading h2,
+  .about-mission-heading h2,
+  .about-tech-heading h2 {
+    font-size: 26px;
+  }
+
+  .about-disclaimer {
+    margin-left: 6%;
+    margin-right: 6%;
+  }
+}

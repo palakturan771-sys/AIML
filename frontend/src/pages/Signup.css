@@ -1,0 +1,261 @@
+
+.signup-page {
+  min-height: 700px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f8fafc;
+}
+
+.signup-left {
+  background: linear-gradient(145deg, #0d7c85, #102a43);
+  color: white;
+  padding: 55px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.signup-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.signup-brand svg {
+  color: #38bdf8;
+}
+
+.signup-brand b {
+  color: #38bdf8;
+}
+
+.signup-welcome {
+  max-width: 470px;
+}
+
+.signup-tag {
+  color: #bae6fd;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.signup-welcome h1 {
+  font-size: clamp(35px, 4vw, 49px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.signup-welcome h1 span {
+  color: #7dd3fc;
+}
+
+.signup-welcome > p {
+  color: #dbeafe;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.signup-benefit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  color: #e0f2fe;
+}
+
+.signup-benefit svg {
+  color: #7dd3fc;
+}
+
+.signup-left-footer {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.signup-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 25px;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 35px;
+  background: white;
+  border: 1px solid #e5edf2;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(16, 42, 67, 0.07);
+}
+
+.signup-card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  color: #0d7c85;
+  background: #e0f2fe;
+  margin-bottom: 20px;
+}
+
+.signup-card h2 {
+  font-size: 27px;
+  color: #102a43;
+}
+
+.signup-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin: 9px 0 22px;
+}
+
+.signup-card form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 15px 0 8px;
+  color: #102a43;
+}
+
+.signup-input {
+  height: 47px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #dce4ec;
+  border-radius: 9px;
+  color: #64748b;
+  transition: 0.3s;
+}
+
+.signup-input:focus-within {
+  border-color: #0d7c85;
+  box-shadow: 0 0 0 3px rgba(13, 124, 133, 0.1);
+}
+
+.signup-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #102a43;
+  font-size: 13px;
+}
+
+.signup-password-toggle {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: none;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.signup-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 9px;
+  background: #0d7c85;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.signup-submit:hover {
+  background: #095e65;
+  transform: translateY(-2px);
+}
+
+.signup-error,
+.signup-success {
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.signup-error {
+  color: #dc2626;
+}
+
+.signup-success {
+  color: #0d7c85;
+}
+
+.signup-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 23px 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.signup-divider::before,
+.signup-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e5edf2;
+}
+
+.login-prompt {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.login-prompt a {
+  color: #0d7c85;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.signup-back-home {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  color: #64748b;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.signup-back-home:hover {
+  color: #0d7c85;
+}
+
+@media (max-width: 800px) {
+  .signup-page {
+    grid-template-columns: 1fr;
+  }
+
+  .signup-left {
+    min-height: 300px;
+    padding: 35px 8%;
+  }
+
+  .signup-left-footer {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 25px 20px;
+  }
+
+  .signup-right {
+    padding: 30px 15px;
+  }
+}
