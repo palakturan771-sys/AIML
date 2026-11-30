@@ -96,7 +96,7 @@ function ReportAnalysis() {
       const text = data.extracted_text;
     setExtractedText(text);
        const structuredResponse = await fetch(
-      "http://127.0.0.1:5000/api/report/structured-analysis",
+      "https://aiml-r73q.onrender.com/api/report/structured-analysis",
       {
         method: "POST",
         headers: {
