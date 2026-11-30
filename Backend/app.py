@@ -19,10 +19,10 @@ import pytesseract
 from PIL import Image
 from flask import Flask, request, jsonify
 
-
-pytesseract.pytesseract.tesseract_cmd = (
+if os.name=="nt":
+    pytesseract.pytesseract.tesseract_cmd = (
     r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+    )
 app = Flask(__name__)
 CORS(app)
 app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
@@ -594,9 +594,8 @@ def analyze_report():
 # RUN APPLICATION
 # -------------------------------
 if __name__ == "__main__":
-
+    port=int(os.environ.get("PORT",5000))
     app.run(
-        host="127.0.0.1",
-        port=5000,
-        debug=True
+        host="0.0.0.0",
+        port=port
     )
