@@ -7,3 +7,4 @@ scikit-learn
 joblib
 pymongo
 dnspython
+python-dotenv
