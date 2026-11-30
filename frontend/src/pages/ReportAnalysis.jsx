@@ -79,7 +79,7 @@ function ReportAnalysis() {
       formData.append("file", file);
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/report/analyze",
+        "https://aiml-r73q.onrender.com/api/report/analyze",
         {
           method: "POST",
           body: formData
