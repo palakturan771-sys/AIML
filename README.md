@@ -1,240 +1,116 @@
-# BreastCare AI 🩺
+BreastCare AI
 
-### AI-Powered Breast Cancer Classification & Breast Health Analysis Platform
+BreastCare AI is a web-based project that combines machine learning and web technologies to explore breast cancer classification and simplify the analysis of uploaded medical reports.
 
-BreastCare AI is a full-stack web application designed to explore breast health through machine learning-based classification, medical report text extraction, trend visualization, and specialist/hospital search.
+I developed this project to understand how AI/ML models can be integrated into a full-stack web application and how such technology can help users explore health-related information through an interactive interface.
 
-The project combines Artificial Intelligence, Machine Learning, OCR and web technologies to provide an interactive educational platform for breast health information and analysis.
+About the Project
 
----
+BreastCare AI uses a machine learning model trained on the Wisconsin Diagnostic Breast Cancer dataset. Users can explore the prediction feature by entering cell measurement values, upload medical reports for text extraction and structured analysis, and view trend-related visualizations.
 
-## 🚀 Features
+The application also includes a specialist finder to help users locate medical specialists and hospitals using Google Maps.
 
-- **User Authentication:** User registration and login system.
-- **AI Prediction:** Machine learning-based classification using the Wisconsin Diagnostic Breast Cancer dataset.
-- **Report Analysis:** Upload medical reports in PDF or image format and extract text using OCR.
-- **Marker Extraction:** Extract selected breast-related tumor marker values from report text when detected.
-- **Trend Analysis:** Interactive visualizations for illustrative yearly and age-group data.
-- **Specialist Finder:** Explore different types of breast health specialists.
-- **Hospital Finder:** Search for hospitals and specialists through Google Maps.
-- **Protected Routes:** Restrict access to selected application pages unless logged in.
+Features
 
----
+- User Authentication: Register and log in to access the application.
+- AI Breast Cancer Prediction: Predict the classification of breast cell measurements using a trained machine learning model.
+- Medical Report Analysis: Upload PDF or image reports to extract text and identify selected medical markers.
+- Trend Analysis: View charts and visualizations related to breast health data.
+- Specialist Finder: Search for specialists and hospitals based on location.
 
-## 🛠 Technologies Used
+Technologies Used
 
-### Frontend
+Frontend
+
 - React.js
-- JavaScript
+- Vite
 - CSS
 - React Router
 - Lucide React
 
-### Backend
+Backend
+
 - Python
 - Flask
-- Flask-CORS
-- Scikit-learn
-- PyJWT
-- Pytesseract
-- PyMuPDF
+- REST APIs
 
-### Database
+Machine Learning
+
+- Scikit-learn
+- Pandas
+- NumPy
+
+Database
+
 - MongoDB Atlas
 
-### Machine Learning
-- Logistic Regression
-- Wisconsin Diagnostic Breast Cancer Dataset
-- Scikit-learn
+Other Tools
 
----
+- Tesseract OCR
+- PyMuPDF
+- JWT Authentication
+- Git and GitHub
 
-## 🧠 Machine Learning Model
+Machine Learning Model
 
-The project uses the **Wisconsin Diagnostic Breast Cancer (WDBC) dataset**.
+The prediction feature is based on the Wisconsin Diagnostic Breast Cancer (WDBC) dataset. The dataset contains numerical measurements of cell nuclei extracted from breast mass images.
 
-- Dataset samples: 569
-- Features: 30 numerical features
-- Classification: Benign and Malignant
-- Model: Logistic Regression
-- Data preprocessing and evaluation performed using Scikit-learn.
+The model uses these measurements to classify samples into two categories:
 
-The model analyzes numerical features extracted from cell nuclei measurements to classify samples into the dataset's two categories.
+- Benign
+- Malignant
 
----
+A Logistic Regression model was trained using the dataset and integrated into the backend for prediction.
 
-## 📊 Report Analysis
+Report Analysis
 
-The report analysis module allows users to:
+The report analysis feature allows users to upload PDF or image files of medical reports. OCR is used to extract text from the uploaded documents, followed by basic processing to identify selected markers and their values.
 
-- Upload PDF and image-based medical reports.
-- Extract text using OCR.
-- Identify selected marker values through text processing.
-- Display extracted text and detected values.
+Trend Analysis
 
-OCR and marker extraction may produce incomplete or incorrect results depending on the report format.
+The trend analysis section provides graphical representations of health-related data to make the information easier to explore and understand.
 
----
+Specialist Finder
 
-## 📈 Trend Analysis
+Users can enter a location to search for relevant medical specialists or hospitals through Google Maps.
 
-The Trend Analysis module presents graphical comparisons of illustrative yearly and age-group values.
+Project Structure
 
-<sub>The current charts use demonstration data and do not represent verified epidemiological statistics.</sub>
-
----
-
-## 🏥 Specialist Finder
-
-The specialist finder provides information about:
-
-- Breast surgeons
-- Medical oncologists
-- Radiologists
-- Breast health specialists
-
-Users can enter a location and search for nearby hospitals and specialists using Google Maps.
-
----
-
-## 📂 Project Structure
-
-```text
-BreastCancer/
+BreastCare AI
 │
 ├── frontend/
 │   ├── src/
-│   │   ├── components/
-│   │   │   ├── Navbar.jsx
-│   │   │   └── ProtectedRoute.jsx
-│   │   ├── pages/
-│   │   │   ├── Home.jsx
-│   │   │   ├── About.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   ├── Dashboard.jsx
-│   │   │   ├── Prediction.jsx
-│   │   │   ├── ReportAnalysis.jsx
-│   │   │   ├── TrendAnalysis.jsx
-│   │   │   └── SpecialistFinder.jsx
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── index.css
+│   ├── public/
 │   └── package.json
 │
 ├── Backend/
-│   ├── models/
-│   │   └── breast_cancer_model.pkl
-│   ├── dataset/
-│   │   └── breast_cancer_dataset.csv
-│   ├── app.py
-│   ├── requirements.txt
-│   └── .env
+│  ├── app.py
+│  ├── models/
+│  ├── dataset/
+│  └── requirements.txt
 │
 └── README.md
-```
 
----
+Running the Project Locally
 
-## ⚙ Installation & Setup
+Frontend
 
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd BreastCancer
-```
-
-### 2. Setup Backend
-
-```bash
-cd Backend
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Configure the `.env` file with the required environment variables, including MongoDB connection details and JWT secret.
-
-Start the backend:
-
-```bash
-python app.py
-```
-
-The backend will generally be available at:
-
-`http://127.0.0.1:5000`
-
-### 3. Setup Frontend
-
-Open a separate terminal:
-
-```bash
-cd frontend
-```
-
-Install dependencies:
-
-```bash
+#cd frontend
 npm install
-```
-
-Start the frontend:
-
-```bash
 npm run dev
-```
 
-Open the Vite URL shown in your terminal, usually:
+Backend
 
-`http://localhost:5173`
+#cd Backend
+pip install -r requirements.txt
+python app.py
 
----
+Configure the required environment variables before running the backend.
 
-## 🔗 Backend API Modules
+Project Objective
 
-| API | Purpose |
-|---|---|
-| `/` | Backend welcome/status |
-| `/api/health` | Backend health check |
-| `/api/sample` | Sample data |
-| `/api/predict` | ML prediction |
-| `/api/auth/signup` | User registration |
-| `/api/auth/login` | User authentication |
-| `/api/report/analyze` | Report text extraction |
-| `/api/report/structured-analysis` | Report text analysis |
+The main objective of BreastCare AI is to build a practical full-stack application that demonstrates the integration of machine learning, web development, database management and OCR-based document processing.
 
----
+Important Note
 
-## 🔐 Security
-
-- User authentication using JWT.
-- Frontend protected routes.
-- MongoDB Atlas database connectivity.
-- Environment variables for sensitive configuration.
-
----
-
-## 🎯 Project Objectives
-
-- Apply Machine Learning in a healthcare-related educational application.
-- Develop a full-stack web application using React and Flask.
-- Integrate OCR for medical report text extraction.
-- Connect a web application to a cloud database.
-- Provide visual data exploration and specialist search functionality.
-
----
-
-## 👩‍💻 Project
-
-**Project Name:** BreastCare AI  
-**Domain:** Artificial Intelligence & Healthcare  
-**Development Stack:** MERN-style frontend/database integration with a Python Flask ML backend (React + MongoDB + Flask + Python)
-
----
-
-*This project is an educational demonstration. Its machine learning model and report analysis are not clinically validated.*
+This project is developed for educational and demonstration purposes. Machine learning predictions and report analysis results are not a substitute for professional medical diagnosis or advice.
