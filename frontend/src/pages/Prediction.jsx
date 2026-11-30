@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./Prediction.css";
 
-const API_URL = "http://127.0.0.1:5000";
+const API_URL = "https://aiml-r73q.onrender.com";
 
 const featureGroups = [
   {
