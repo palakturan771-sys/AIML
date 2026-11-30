@@ -8,3 +8,9 @@ joblib
 pymongo
 dnspython
 python-dotenv
+bcrypt
+PyJWT
+pytesseract
+PyMuPDF
+Pillow
+gunicorn
