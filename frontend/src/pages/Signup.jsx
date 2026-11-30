@@ -54,7 +54,7 @@ function Signup() {
       setLoading(true);
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/auth/signup",
+        "https://aiml-r73q.onrender.com/api/auth/signup",
         {
           method: "POST",
           headers: {
